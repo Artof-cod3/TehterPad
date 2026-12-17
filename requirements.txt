@@ -1,0 +1,4 @@
+aiohttp>=3.9
+websockets>=12
+pynput>=1.7.6
+qrcode>=7.4

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#141517">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="TetherPad">
+  <title>TetherPad</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="brand">TetherPad</div>
+      <div class="status" aria-live="polite">
+        <span id="dot" class="dot"></span>
+        <span id="statusText">Connecting</span>
+      </div>
+    </header>
+
+    <main id="pad" aria-label="Trackpad">
+      <div id="padHint">
+        <span class="hint-title">Drag to move</span>
+        <span class="hint-sub">Tap = left click &nbsp;·&nbsp; 2 fingers tap = right click &nbsp;·&nbsp; 2 fingers drag = scroll</span>
+      </div>
+      <div id="kbRow">
+        <input id="kbInput" type="text" placeholder="Type here to send keys to the laptop"
+               autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+               enterkeyhint="send" aria-label="Keyboard input">
+      </div>
+    </main>
+
+    <nav id="actions" aria-label="Actions">
+      <button id="btn-back" class="btn" type="button" aria-label="Browser back">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/><path d="M8 12h12"/></svg>
+        <span>Back</span>
+      </button>
+      <button id="btn-left" class="btn" type="button" aria-label="Left click">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7H6"/><path d="M6 10h6" class="fill"/></svg>
+        <span>Left</span>
+      </button>
+      <button id="btn-right" class="btn" type="button" aria-label="Right click">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7h6"/><path d="M12 10h6" class="fill"/></svg>
+        <span>Right</span>
+      </button>
+      <button id="btn-fwd" class="btn" type="button" aria-label="Browser forward">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/><path d="M4 12h12"/></svg>
+        <span>Fwd</span>
+      </button>
+      <button id="btn-kb" class="btn" type="button" aria-label="Toggle keyboard" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg>
+        <span>Keys</span>
+      </button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
